@@ -16,8 +16,8 @@ This is the static website for Protospace, a non-profit makerspace in Calgary, A
 
 - Every page must be an `index.html` inside its own route directory under `public/`:
   - `/index.html`
-  - `/the-space/index.html`
-  - `/tools/index.html`
+  - `/spaces/index.html` (Spaces & Tools hub, including the full tool catalogue)
+  - `/classes/index.html`
   - `/join-us/index.html`
   - `/contact/index.html`
   - `/wood-shop/index.html`
@@ -26,10 +26,11 @@ This is the static website for Protospace, a non-profit makerspace in Calgary, A
   - `/sewing-room/index.html`
   - `/electronics-lab/index.html`
   - `/3d-printers/index.html`
+  - `/software/index.html`
+- `/the-space/` and `/tools/` are retired routes kept only as `noindex` redirect stubs pointing to `/spaces/`. Do not link to them.
 - Use trailing-slash internal links, such as `/contact/` and `/wood-shop/`.
-- Keep the shared header, navigation, sidebar, and footer consistent across pages.
-- The sidebar should appear on the right on desktop and below the main content on mobile.
-- The contact page is allowed to use its full-width layout when appropriate.
+- Keep the shared header, navigation, and footer consistent across pages.
+- There is no sidebar. Open-house information, address, parking, contact details, and the map live in the shared footer.
 
 ## Readable HTML
 
@@ -67,10 +68,17 @@ Keep source code pleasant for humans to read and edit.
 
 When adding or editing a page, match the existing structure:
 
-- Header with Protospace logo and links to Spaces, Tools, Membership, Contact, Portal, and Wiki
+- Header with Protospace logo and links to Spaces & Tools, Classes, Membership, Contact, Portal, and Wiki. Mark the current section with `aria-current="page"` (specialty pages mark Spaces & Tools).
 - Main page content with one meaningful `<h1>`
-- Sidebar containing the current open-house information, address, parking details, map iframe, and search control where applicable
-- Footer containing YouTube, FAQ, and Facebook links
+- Footer containing the open-house information, address, parking details, contact details, map iframe, and YouTube, GitHub, and Facebook links
+
+Specialty pages (wood shop, metal shop, laser cutters, sewing room, electronics lab, 3D printers, software) share one structure:
+
+- A section menu (The Space, The Tools, Classes): sticky on the left on desktop and across the top on mobile.
+- The Space: a photo carousel (`data-carousel`). Each photo links to its full-size JPEG with `data-lightbox`, which opens the lightbox.
+- The Tools: a short highlight list (about 3–8 of the most important tools), written as `<ul class="tools-grid" data-tool-ids="172|186|...">`. `/specialty.js` fills it from `/tools.json` in the order given. Every tool appears in the full catalogue on `/spaces/`.
+- Classes: class cards. Keep `/classes/` in sync when cards change.
+- New specialties also need a tile on `/spaces/`, an icon in `/assets/icons/` on the home page, and a section on `/classes/`.
 
 Keep the current open-house information consistent:
 
@@ -79,7 +87,7 @@ Keep the current open-house information consistent:
 - Visitors can drop in for a tour
 - Address: 1530 27th Avenue NE, Bay 108, Calgary, Alberta, Canada, T2E 7S6
 
-If this information changes, update the sidebar, relevant page copy, JSON-LD, and `llms.txt` together.
+If this information changes, update the footer on every page, the home page visit card, relevant page copy, JSON-LD, and `llms.txt` together.
 
 ## Assets
 

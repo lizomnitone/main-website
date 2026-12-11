@@ -4,10 +4,10 @@
 		<loc>https://protospace.ca/</loc>
 	</url>
 	<url>
-		<loc>https://protospace.ca/the-space/</loc>
+		<loc>https://protospace.ca/spaces/</loc>
 	</url>
 	<url>
-		<loc>https://protospace.ca/tools/</loc>
+		<loc>https://protospace.ca/classes/</loc>
 	</url>
 	<url>
 		<loc>https://protospace.ca/join-us/</loc>
@@ -32,5 +32,8 @@
 	</url>
 	<url>
 		<loc>https://protospace.ca/3d-printers/</loc>
+	</url>
+	<url>
+		<loc>https://protospace.ca/software/</loc>
 	</url>
 </urlset>

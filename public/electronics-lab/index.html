@@ -5,19 +5,20 @@
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width,initial-scale=1" />
 	<link rel="icon" href="/assets/favicon.png" type="image/png" />
-	<meta name="description" content="Explore Protospace’s electronics lab in Calgary, with workbenches, test equipment, soldering tools, and components for member projects." />
+	<meta name="description" content="Explore the Protospace electronics lab in Calgary: soldering stations, oscilloscopes, power supplies, and components, plus electronics classes." />
 	<link rel="canonical" href="https://protospace.ca/electronics-lab/" />
 	<meta property="og:title" content="Electronics Lab – Protospace" />
-	<meta property="og:description" content="Explore Protospace’s electronics lab in Calgary, with workbenches, test equipment, soldering tools, and components for member projects." />
+	<meta property="og:description" content="Explore the Protospace electronics lab in Calgary: soldering stations, oscilloscopes, power supplies, and components, plus electronics classes." />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://protospace.ca/electronics-lab/" />
-	<meta property="og:image" content="https://protospace.ca/assets/electronics-lab-1-800.jpg" />
+	<meta property="og:image" content="https://protospace.ca/assets/electronics-lab-1-1600.jpg" />
 	<meta property="og:site_name" content="Protospace" />
 	<meta name="twitter:card" content="summary_large_image" />
 	<title>Electronics Lab – Protospace</title>
 	<link rel="preload" href="/styles.css" as="style" />
 	<link rel="stylesheet" href="/styles.css" />
-		<script type="application/ld+json">
+	<script src="/specialty.js" defer></script>
+	<script type="application/ld+json">
 {
 	"@context": "https://schema.org",
 	"@type": [
@@ -60,16 +61,16 @@
 		"contactType": "customer service"
 	}
 }
-		</script>
-	</head>
+	</script>
+</head>
 
 <body>
 	<header>
 		<div class="nav-wrap">
 			<a class="brand" href="/"><img width="360" height="70" src="/assets/logo-white.svg" alt="Protospace" /></a>
 			<nav class="nav">
-				<a href="/the-space/">Spaces</a>
-				<a href="/tools/">Tools</a>
+				<a href="/spaces/" aria-current="page">Spaces &amp; Tools</a>
+				<a href="/classes/">Classes</a>
 				<a href="/join-us/">Membership</a>
 				<a href="/contact/">Contact</a>
 				<a href="https://my.protospace.ca" class="external">Portal</a>
@@ -78,63 +79,121 @@
 		</div>
 	</header>
 	<div class="content">
-		<div class="layout">
-			<main>
-				<h1>Electronics Lab</h1>
-				<div class="entry">
-					<figure>
-						<picture>
-							<source type="image/webp" srcset="/assets/electronics-lab-1-400.webp 400w, /assets/electronics-lab-1-800.webp 800w, /assets/electronics-lab-1-1600.webp 1600w" sizes="(max-width: 760px) calc(100vw - 24px), 750px" />
-							<img width="800" height="602" src="/assets/electronics-lab-1-800.jpg" srcset="/assets/electronics-lab-1-400.jpg 400w, /assets/electronics-lab-1-800.jpg 800w, /assets/electronics-lab-1-1600.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 24px), 750px" alt="Overview of the Protospace electronics lab" fetchpriority="high" decoding="async" />
-						</picture>
-					</figure>
-
-					<figure>
-						<picture>
-							<source type="image/webp" srcset="/assets/electronics-lab-2-400.webp 400w, /assets/electronics-lab-2-800.webp 800w, /assets/electronics-lab-2-1600.webp 1600w" sizes="(max-width: 760px) calc(100vw - 24px), 750px" />
-							<img width="800" height="602" src="/assets/electronics-lab-2-800.jpg" srcset="/assets/electronics-lab-2-400.jpg 400w, /assets/electronics-lab-2-800.jpg 800w, /assets/electronics-lab-2-1600.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 24px), 750px" alt="Electronics workbench with test equipment and components" loading="lazy" decoding="async" />
-						</picture>
-					</figure>
-
-					<figure>
-						<picture>
-							<source type="image/webp" srcset="/assets/electronics-lab-3-400.webp 400w, /assets/electronics-lab-3-800.webp 800w, /assets/electronics-lab-3-1600.webp 1600w" sizes="(max-width: 760px) calc(100vw - 24px), 750px" />
-							<img width="800" height="602" src="/assets/electronics-lab-3-800.jpg" srcset="/assets/electronics-lab-3-400.jpg 400w, /assets/electronics-lab-3-800.jpg 800w, /assets/electronics-lab-3-1600.jpg 1600w" sizes="(max-width: 760px) calc(100vw - 24px), 750px" alt="Electronics parts storage and repair bench" loading="lazy" decoding="async" />
-						</picture>
-					</figure>
+		<main class="specialty">
+			<p class="breadcrumb"><a href="/spaces/">Spaces &amp; Tools</a></p>
+			<h1>Electronics Lab</h1>
+			<p class="lead">Soldering stations, oscilloscopes, bench power supplies and a well-stocked parts stash for building, repairing and hacking electronics.</p>
+			<div class="specialty-layout">
+				<nav class="section-nav" aria-label="On this page">
+					<a href="#the-space">The Space</a>
+					<a href="#the-tools">The Tools</a>
+					<a href="#classes">Classes</a>
+				</nav>
+				<div class="specialty-sections entry">
+					<section id="the-space" aria-labelledby="the-space-heading">
+						<h2 id="the-space-heading">The Space</h2>
+						<div class="carousel" data-carousel>
+							<button class="carousel-button carousel-prev" type="button" aria-label="Previous photo" data-carousel-prev hidden>‹</button>
+							<ul class="carousel-track" data-carousel-track>
+								<li>
+									<a class="lightbox-link" href="/assets/electronics-lab-1-1600.jpg" data-lightbox>
+										<picture>
+											<source type="image/webp" srcset="/assets/electronics-lab-1-400.webp 400w, /assets/electronics-lab-1-800.webp 800w, /assets/electronics-lab-1-1600.webp 1600w" sizes="(max-width: 820px) 85vw, 620px" />
+											<img width="800" height="602" src="/assets/electronics-lab-1-800.jpg" srcset="/assets/electronics-lab-1-400.jpg 400w, /assets/electronics-lab-1-800.jpg 800w, /assets/electronics-lab-1-1600.jpg 1600w" sizes="(max-width: 820px) 85vw, 620px" alt="Overview of the Protospace electronics lab" fetchpriority="high" decoding="async" />
+										</picture>
+									</a>
+								</li>
+								<li>
+									<a class="lightbox-link" href="/assets/electronics-lab-2-1600.jpg" data-lightbox>
+										<picture>
+											<source type="image/webp" srcset="/assets/electronics-lab-2-400.webp 400w, /assets/electronics-lab-2-800.webp 800w, /assets/electronics-lab-2-1600.webp 1600w" sizes="(max-width: 820px) 85vw, 620px" />
+											<img width="800" height="602" src="/assets/electronics-lab-2-800.jpg" srcset="/assets/electronics-lab-2-400.jpg 400w, /assets/electronics-lab-2-800.jpg 800w, /assets/electronics-lab-2-1600.jpg 1600w" sizes="(max-width: 820px) 85vw, 620px" alt="Electronics workbench with test equipment and components" loading="lazy" decoding="async" />
+										</picture>
+									</a>
+								</li>
+								<li>
+									<a class="lightbox-link" href="/assets/electronics-lab-3-1600.jpg" data-lightbox>
+										<picture>
+											<source type="image/webp" srcset="/assets/electronics-lab-3-400.webp 400w, /assets/electronics-lab-3-800.webp 800w, /assets/electronics-lab-3-1600.webp 1600w" sizes="(max-width: 820px) 85vw, 620px" />
+											<img width="800" height="602" src="/assets/electronics-lab-3-800.jpg" srcset="/assets/electronics-lab-3-400.jpg 400w, /assets/electronics-lab-3-800.jpg 800w, /assets/electronics-lab-3-1600.jpg 1600w" sizes="(max-width: 820px) 85vw, 620px" alt="Electronics parts storage and repair bench" loading="lazy" decoding="async" />
+										</picture>
+									</a>
+								</li>
+							</ul>
+							<button class="carousel-button carousel-next" type="button" aria-label="Next photo" data-carousel-next hidden>›</button>
+						</div>
+					</section>
+					<section id="the-tools" aria-labelledby="the-tools-heading">
+						<h2 id="the-tools-heading">The Tools</h2>
+						<p>Each tool links to its page on the <a href="https://wiki.protospace.ca" class="external">Protospace Wiki</a>, with training requirements, manuals and tips. These are the highlights; search <a href="/spaces/#all-tools">all of our tools</a> for the full list.</p>
+						<ul class="tools-grid" data-tool-ids="167|28|30|31|16|20">
+							<li>Loading tools…</li>
+						</ul>
+					</section>
+					<section id="classes" aria-labelledby="classes-heading">
+						<h2 id="classes-heading">Classes</h2>
+						<p>Classes are taught by volunteer members and booked through the member portal. Here are some we run:</p>
+						<ul class="class-grid">
+							<li class="class-card">
+								<picture>
+									<source type="image/webp" srcset="/assets/electronics-lab-2-400.webp 400w, /assets/electronics-lab-2-800.webp 800w, /assets/electronics-lab-2-1600.webp 1600w" sizes="(max-width: 560px) calc(100vw - 24px), 280px" />
+									<img width="800" height="602" src="/assets/electronics-lab-2-800.jpg" srcset="/assets/electronics-lab-2-400.jpg 400w, /assets/electronics-lab-2-800.jpg 800w, /assets/electronics-lab-2-1600.jpg 1600w" sizes="(max-width: 560px) calc(100vw - 24px), 280px" alt="" loading="lazy" decoding="async" />
+								</picture>
+								<h3>Soldering I: Basic Soldering</h3>
+								<p>Learn to make clean, reliable solder joints, starting from zero.</p>
+							</li>
+							<li class="class-card">
+								<picture>
+									<source type="image/webp" srcset="/assets/electronics-lab-1-400.webp 400w, /assets/electronics-lab-1-800.webp 800w, /assets/electronics-lab-1-1600.webp 1600w" sizes="(max-width: 560px) calc(100vw - 24px), 280px" />
+									<img width="800" height="602" src="/assets/electronics-lab-1-800.jpg" srcset="/assets/electronics-lab-1-400.jpg 400w, /assets/electronics-lab-1-800.jpg 800w, /assets/electronics-lab-1-1600.jpg 1600w" sizes="(max-width: 560px) calc(100vw - 24px), 280px" alt="" loading="lazy" decoding="async" />
+								</picture>
+								<h3>Electronics 1: Basic Electronics &amp; Breadboarding</h3>
+								<p>Voltage, current and components, with hands-on breadboard circuits.</p>
+							</li>
+							<li class="class-card">
+								<picture>
+									<source type="image/webp" srcset="/assets/electronics-lab-3-400.webp 400w, /assets/electronics-lab-3-800.webp 800w, /assets/electronics-lab-3-1600.webp 1600w" sizes="(max-width: 560px) calc(100vw - 24px), 280px" />
+									<img width="800" height="602" src="/assets/electronics-lab-3-800.jpg" srcset="/assets/electronics-lab-3-400.jpg 400w, /assets/electronics-lab-3-800.jpg 800w, /assets/electronics-lab-3-1600.jpg 1600w" sizes="(max-width: 560px) calc(100vw - 24px), 280px" alt="" loading="lazy" decoding="async" />
+								</picture>
+								<h3>Electronics: Creating PCBs with Free Software</h3>
+								<p>Design your own printed circuit board with free tools.</p>
+							</li>
+						</ul>
+						<p><a href="https://my.protospace.ca/classes" class="external">See upcoming classes on the member portal</a></p>
+					</section>
 				</div>
-			</main>
-			<aside class="sidebar">
-				<section>
-					<h2>2026 Schedule:</h2>
-					<p class="green">
-						Open House every Tuesday from 7-9 pm (even holidays). Just drop in for a tour!
-					</p>
-					<p>
-						<a href="https://youtu.be/B9w5G6Rn99A" class="external">Watch the Protospace mini tour video</a>
-					</p>
-				</section>
-				<section>
-					<p>1530 27th Avenue NE<br />Bay 108<br />Calgary, Alberta, Canada<br />T2E 7S6</p>
-					<p><b>Parking:</b> For open house, park in the front lot (southeast) or on the street.</p>
-					<iframe
-						class="map"
-						loading="lazy"
-						src="https://maps.google.com/maps?width=300&amp;height=100&amp;hl=en&amp;q=Protospace%2C%20Calgary&amp;ie=UTF8&amp;t=&amp;z=12&amp;iwloc=B&amp;output=embed"
-						title="Map to Protospace"
-					></iframe>
-				</section>
-			</aside>
-		</div>
+			</div>
+		</main>
 	</div>
 	<footer>
 		<div class="footer-inner">
-			<div class="footer-links">
-				<div><a href="https://www.youtube.com/user/calgaryprotospace/playlists" class="external">YouTube</a></div>
-				<div><a href="https://github.com/Protospace" class="external">GitHub</a></div>
-				<div><a href="https://www.facebook.com/CalgaryProtospace/" class="external">Facebook</a></div>
+			<div class="footer-grid">
+				<section class="footer-visit" aria-labelledby="footer-visit-heading">
+					<h2 id="footer-visit-heading">Visit us</h2>
+					<p class="open-house">Open house every Tuesday from 7–9 pm (even holidays). Just drop in for a tour!</p>
+					<p><a href="https://youtu.be/B9w5G6Rn99A" class="external">Watch the Protospace mini tour video</a></p>
+					<p>1530 27th Avenue NE, Bay 108<br />Calgary, Alberta, Canada<br />T2E 7S6</p>
+					<p><b>Parking:</b> For open house, park in the front lot (southeast) or on the street.</p>
+				</section>
+				<section class="footer-contact" aria-labelledby="footer-contact-heading">
+					<h2 id="footer-contact-heading">Contact</h2>
+					<p><a href="mailto:info@protospace.ca">info@protospace.ca</a></p>
+					<p>+1 (587) 774-5672 (voicemail only)</p>
+					<p><a href="/contact/">Directions, parking and transit</a></p>
+					<ul class="footer-links">
+						<li><a href="https://www.youtube.com/user/calgaryprotospace/playlists" class="external">YouTube</a></li>
+						<li><a href="https://github.com/Protospace" class="external">GitHub</a></li>
+						<li><a href="https://www.facebook.com/CalgaryProtospace/" class="external">Facebook</a></li>
+					</ul>
+				</section>
+				<iframe
+					class="map"
+					loading="lazy"
+					src="https://maps.google.com/maps?width=300&amp;height=100&amp;hl=en&amp;q=Protospace%2C%20Calgary&amp;ie=UTF8&amp;t=&amp;z=12&amp;iwloc=B&amp;output=embed"
+					title="Map to Protospace"
+				></iframe>
 			</div>
-			<p>© PROTOSPACE 2026 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
+			<p class="footer-copy">© PROTOSPACE 2026 · <a href="https://github.com/Protospace/main-website" class="external">Source Code</a></p>
 		</div>
 	</footer>
 </body>

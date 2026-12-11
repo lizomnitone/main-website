@@ -5,12 +5,14 @@
 ## Main pages
 
 - [Home](https://protospace.ca/): Overview of Protospace, its community, facilities, and membership.
-- [Spaces](https://protospace.ca/the-space/): Description of the facility, available areas, and member equipment.
-- [Tools](https://protospace.ca/tools/): Current tool and equipment catalog, organized by category.
+- [Spaces & Tools](https://protospace.ca/spaces/): Overview of the facility, each specialty area, shared member areas, and the full searchable tool catalog.
+- [Classes](https://protospace.ca/classes/): Member-led classes by specialty, including the required New Member Orientation and Safety class.
 - [Membership](https://protospace.ca/join-us/): Membership dues, benefits, process, duties, and frequently asked questions.
 - [Contact](https://protospace.ca/contact/): Contact information, address, parking, transit, and directions.
 
-## Facilities
+## Specialties
+
+Each specialty page has photos of the space, its tools (linked to the wiki), and example classes.
 
 - [Wood Shop](https://protospace.ca/wood-shop/): Woodworking equipment and workspace.
 - [Metal Shop](https://protospace.ca/metal-shop/): Metalworking equipment and workspace.
@@ -18,6 +20,7 @@
 - [Sewing Room](https://protospace.ca/sewing-room/): Sewing, embroidery, garment printing, and textile equipment.
 - [Electronics Lab](https://protospace.ca/electronics-lab/): Electronics workbenches, test equipment, and components.
 - [3D Printers](https://protospace.ca/3d-printers/): Filament and resin 3D printers.
+- [Software](https://protospace.ca/software/): CAD, CAM, 3D modelling, and programming classes and meetups.
 
 ## Visiting
 
