@@ -931,17 +931,46 @@ main.specialty > .lead {
 }
 
 /* Classes page */
-.callout {
-	margin: 32px 0 16px;
-	padding: 4px 24px;
-	border-left: 6px solid var(--blue);
-	background: #fff;
+.entry ul.class-facts {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 16px;
+	margin: 24px 0;
+	padding: 0;
+	list-style: none;
 }
-.entry .callout h2 {
-	margin-top: 20px;
+.class-facts li {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 22px;
+	border-radius: 4px;
+	background: var(--blue);
+	color: #fff;
 }
-.entry .callout p {
-	margin: 12px 0 20px;
+.class-facts li.class-fact-price {
+	background: #17619f;
+}
+.class-facts strong {
+	font:
+		400 30px/1.05 "Yanone Kaffeesatz",
+		sans-serif;
+	text-transform: uppercase;
+}
+.class-fact-price strong {
+	font-size: 56px;
+	line-height: 0.95;
+}
+.class-fact-price small {
+	font-size: 24px;
+}
+.class-facts span {
+	font-size: 15px;
+	line-height: 1.5;
+}
+.class-facts a {
+	color: #fff;
+	font-weight: 700;
 }
 .entry h2 a {
 	text-decoration: none;
@@ -1292,6 +1321,10 @@ main.specialty > .lead {
 	}
 	.entry ul.benefit-grid {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 10px;
+	}
+	.entry ul.class-facts {
+		grid-template-columns: 1fr;
 		gap: 10px;
 	}
 	.entry ul.membership-facts {
